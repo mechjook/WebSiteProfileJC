@@ -14,50 +14,54 @@ export const NAV_LINKS = [
 
 export const HERO = {
   name: 'José Nicolás Candia',
-  title: 'Ingeniero Informático | Python, SQL, Automatización & Procesamiento de Datos',
+  title: 'Ingeniero Informático | Análisis de Datos, Dashboards, Automatización & Soluciones a Medida',
   subtitles: [
-    'Automatizo procesos críticos con Python y SQL',
-    'Proceso y valido grandes volúmenes de datos a escala',
-    'Conecto datos, procesos y tecnología en soluciones robustas',
-    'Construyo soluciones que la operación necesita',
+    'Transformo datos en dashboards e indicadores para decidir',
+    'Construyo herramientas Python on-demand para la operación',
+    'Automatizo procesos con RPA, ETL y plataformas de datos',
+    'Analizo el problema y construyo la solución que corresponde',
   ],
-  tagline: '+8 años de experiencia en entornos corporativos — automatización, integración de datos y desarrollo de soluciones con impacto real.',
+  tagline: '+8 años creando soluciones en distintos ámbitos — del análisis y visualización de datos para el negocio a la automatización de procesos críticos.',
   description:
-    'Especializado en automatización de procesos, desarrollo con Python, procesamiento de datos masivos e integración de información en contextos de alta exigencia operacional.',
+    'Analizo problemas de negocio y operación para construir la solución adecuada: dashboards e indicadores que apoyan decisiones, herramientas Python a medida, y automatizaciones RPA/ETL integradas con distintas plataformas de datos (PostgreSQL, SQL Server, AWS Athena).',
 }
 
 export const ABOUT = {
   summary:
-    'Ingeniero en Informática con más de 8 años de experiencia en entornos corporativos, especializado en automatización de procesos, desarrollo de soluciones con Python, integración de datos y análisis de información en contextos de alta exigencia operacional. He participado en proyectos para empresas del sector financiero, retail y consumo masivo, aportando en optimización de procesos, certificación contable, automatización operativa e integración de datos.',
+    'Ingeniero en Informática con más de 8 años de experiencia en entornos corporativos, enfocado en analizar problemas de negocio y operación para crear la solución adecuada en cada ámbito: análisis de datos y dashboards para apoyar decisiones, herramientas Python construidas a medida, y automatización de procesos con RPA y ETL sobre distintas plataformas de datos. He participado en proyectos para empresas del sector financiero, retail y consumo masivo, aportando en optimización de procesos, certificación contable, automatización operativa e integración de datos.',
   highlights: [
     {
-      title: 'Automatización y desarrollo con Python',
+      title: 'Análisis de negocio y dashboards',
       description:
-        'Más de 4 años de experiencia directa en automatización, RPA, ETL y procesamiento de datos. Desarrollo soluciones robustas que eliminan tareas manuales y reducen errores en procesos críticos.',
+        'Convierto datos operacionales en dashboards interactivos e indicadores accionables: KPIs, series temporales, detección de anomalías y reportes de conciliación que dan visibilidad para decidir.',
     },
     {
-      title: 'Procesamiento de datos a escala',
+      title: 'Herramientas Python on-demand',
       description:
-        'Fortaleciendo mi perfil en manejo de grandes volúmenes de datos con Python, SQL Server Management Studio y AWS Athena para análisis, transformación, validación y explotación de información.',
+        'Desarrollo herramientas a medida según la necesidad: motores de cálculo con GUI, CLIs parametrizables, portables .exe para usuarios finales y APIs REST — del requerimiento a la solución operando.',
     },
     {
-      title: 'Experiencia corporativa comprobada',
+      title: 'Automatización RPA y ETL',
       description:
-        'Participación en proyectos para BancoEstado, Cencosud Scotiabank, ACL Tecnología, Getronics y Carozzi — desde certificación contable hasta soporte de plataformas empresariales.',
+        'Más de 4 años automatizando procesos críticos con UiPath, Robocorp, Selenium/Playwright y pipelines ETL en Python y Pentaho — eliminando tareas manuales y reduciendo errores.',
     },
     {
-      title: 'Visión técnica orientada a resultados',
+      title: 'Plataformas de datos e integración',
       description:
-        'Combino experiencia práctica en procesos corporativos con un enfoque técnico centrado en trazabilidad, eficiencia y calidad de datos.',
+        'Integro y exploto información en PostgreSQL, SQL Server, AWS Athena, APIs y archivos planos/Excel, con foco en trazabilidad, calidad de datos y consistencia entre fuentes.',
     },
   ],
 }
 
 export const STACK = {
-  'Lenguajes y desarrollo': ['Python', 'SQL', 'JavaScript', 'Regex'],
-  'Datos y análisis': ['SQL Server Management Studio', 'AWS Athena', 'PostgreSQL', 'pandas', 'openpyxl', 'SQLAlchemy', 'APIs REST'],
-  'Automatización y ETL': ['UiPath', 'Pentaho PDI', 'Selenium', 'Robocorp', 'Playwright', 'Power Automate'],
-  'Dev / Herramientas': ['Git', 'GitHub', 'Docker', 'GitHub Actions', 'PyInstaller', 'Excel Avanzado'],
+  'Lenguajes': ['Python', 'SQL', 'JavaScript', 'TypeScript', 'Java', 'GDScript', 'Regex'],
+  'Datos y análisis': ['SQL Server Management Studio', 'AWS Athena', 'PostgreSQL', 'PLpgSQL', 'pandas', 'openpyxl', 'SQLAlchemy', 'Excel Avanzado'],
+  'APIs y backend': ['FastAPI', 'Pydantic', 'APIs REST', 'Spring Boot'],
+  'Machine Learning y estadística': ['scikit-learn', 'Ollama (LLMs locales)'],
+  'Visualización y dashboards': ['Chart.js', 'matplotlib'],
+  'Frontend y GUIs': ['React', 'Vite', 'Tailwind CSS', 'tkinter', 'customtkinter'],
+  'Automatización y ETL': ['UiPath', 'UiPath ReFramework', 'Pentaho PDI', 'Selenium', 'Robocorp', 'Playwright', 'Power Automate', 'BeautifulSoup'],
+  'Testing y DevOps': ['pytest', 'Git', 'GitHub', 'GitHub Actions', 'GitHub Pages', 'Docker', 'PyInstaller'],
 }
 
 export const PROJECTS = [
@@ -142,6 +146,36 @@ export const PROJECTS = [
       'Pipeline ejecuta en menos de 2 segundos. Precision 83% y F1-Score 57% sobre anomalías conocidas. Dashboard con 7 secciones interactivas, heatmap de patrones temporales y contexto explicativo. 33 tests automatizados. Deploy continuo a GitHub Pages.',
   },
   {
+    title: 'Calculadora de prepagos y devolución de intereses',
+    problem:
+      'El recálculo de montos a prepagar e intereses a devolver a clientes con tasa preferencial mal aplicada dependía de una cadena de planillas manuales (query → calendario → calculadora → Excel final), lenta y propensa a errores.',
+    solution:
+      'Desarrollé un motor de cálculo en Python con GUI en tkinter que carga datos desde CSV (detección automática de cabecera y delimitador) o ingreso manual, aplica el calendario de facturación y calcula amortización, intereses e impuestos por cuota, generando resultados descargables y las notas de crédito asociadas.',
+    technologies: ['Python', 'tkinter', 'openpyxl', 'pytest', 'JavaScript', 'GitHub Pages'],
+    impact:
+      'Reemplaza una cadena de cuatro planillas manuales por un flujo único con interfaz gráfica y trazabilidad del cálculo cuota a cuota, reduciendo tiempos y errores de transcripción. Versión demo pública con datos sintéticos, 20 tests y calculadora interactiva desplegada en GitHub Pages.',
+  },
+  {
+    title: 'Conciliación contable de consolidado vs. subsidiarios',
+    problem:
+      'Verificar que el consolidado contable cuadrara con los movimientos de los subsidiarios exigía descargar, descomprimir y cruzar archivos diarios por cuenta y por moneda — un trabajo manual inabordable a escala de universo completo de cuentas.',
+    solution:
+      'Construí un pipeline en dos etapas: la primera descarga los archivos diarios, los descomprime y clasifica los movimientos en 6 buckets contables (4 en pesos y 2 en USD); la segunda consolida el rango de fechas, suma el baseline histórico y compara cada cuenta contra el consolidado, generando un Excel de diferencias. Soporta modo multi-cuenta y cuenta única con opciones CLI parametrizables.',
+    technologies: ['Python', 'openpyxl', 'CLI'],
+    impact:
+      'Reconstrucción de contabilidad a partir de subsidiarios y detección automática de descuadres por cuenta, con reporte de universo completo ejecutable en un comando.',
+  },
+  {
+    title: 'Orquestador multiagente local de LLMs',
+    problem:
+      'Resolver tareas de generación de código con modelos locales requiere coordinar modelos con fortalezas distintas, manejar fallos y validar la calidad del resultado — algo que un solo prompt no garantiza.',
+    solution:
+      'Diseñé un orquestador local sobre Ollama que coordina dos LLMs (uno de razonamiento y uno de código) mediante una state machine de 11 estados: interpreta la solicitud, reintenta con feedback de un QA Reviewer, hace fallback al modelo alterno y descompone el problema en subtareas si todo lo demás falla. Entrega un proyecto materializado en disco con manifiesto, README sintético y requirements consolidados. Incluye CLI y GUI.',
+    technologies: ['Python', 'Ollama', 'customtkinter', 'pytest'],
+    impact:
+      '307 tests pasando y 95,4% de cobertura en el núcleo. Sistema funcional end-to-end validado contra Ollama real, con presupuestos globales de tokens, truncado defensivo e internacionalización.',
+  },
+  {
     title: 'Herramientas internas de productividad',
     problem:
       'Equipos operativos dedicaban tiempo significativo a tareas repetitivas que podían estandarizarse y automatizarse con herramientas simples.',
@@ -218,6 +252,12 @@ export const GITHUB_REPOS = [
     link: 'https://mechjook.github.io/DemostrationETL/',
   },
   {
+    name: 'DemostrationPrepagoCalculator',
+    description: 'Calculadora de prepagos y devolución de intereses: motor Python con calendario de facturación por ciclos, 20 tests y demo interactiva. Datos 100% sintéticos.',
+    technologies: ['Python', 'pytest', 'JavaScript', 'GitHub Actions'],
+    link: 'https://mechjook.github.io/DemostrationPrepagoCalculator/',
+  },
+  {
     name: 'ExtractorSII-F29',
     description: 'Bot RPA que automatiza la extracción del Formulario 29 desde el portal del SII para múltiples contribuyentes.',
     technologies: ['Python', 'Selenium', 'tkinter'],
@@ -244,6 +284,97 @@ export const GITHUB_REPOS = [
     technologies: ['Python', 'Playwright', 'Google APIs'],
     private: true,
     privateReason: 'Repositorio privado por contener trazas de datos sensibles de entornos corporativos reales.',
+  },
+  {
+    name: 'CalculadorPrepagoDev',
+    description: 'Motor de cálculo y GUI para automatizar el recálculo de prepagos, amortización, intereses e impuestos, reemplazando una cadena de planillas manuales. Versión demo pública: DemostrationPrepagoCalculator.',
+    technologies: ['Python', 'tkinter', 'openpyxl'],
+    private: true,
+    privateReason: 'Repositorio privado por contener trazas de datos sensibles de entornos corporativos reales.',
+  },
+  {
+    name: 'MatchMCF-SUB',
+    description: 'Pipeline de conciliación en dos etapas que reconstruye la contabilidad desde los subsidiarios y la compara contra el consolidado, generando Excel de diferencias por cuenta y moneda.',
+    technologies: ['Python', 'openpyxl'],
+    private: true,
+    privateReason: 'Repositorio privado por contener trazas de datos sensibles de entornos corporativos reales.',
+  },
+  {
+    name: 'Campa-asBECH',
+    description: 'Automatización de procesos de campañas para sistemas corporativos y locales, con generación y validación de archivos de entrada y salida.',
+    technologies: ['Python'],
+    private: true,
+    privateReason: 'Repositorio privado por contener trazas de datos sensibles de entornos corporativos reales.',
+  },
+  {
+    name: 'Proyecto_certificacion_contable',
+    description: 'Manejo de data contable y automatización de las validaciones requeridas en el proceso de certificación contable.',
+    technologies: ['Python', 'PLpgSQL', 'PostgreSQL'],
+    private: true,
+    privateReason: 'Repositorio privado por contener trazas de datos sensibles de entornos corporativos reales.',
+  },
+  {
+    name: 'CoderModelOrchestator',
+    description: 'Orquestador local multiagente sobre Ollama con fallback entre modelos, QA Reviewer y atomización de tareas; CLI + GUI, 307 tests y 95% de cobertura en el núcleo.',
+    technologies: ['Python', 'Ollama', 'customtkinter', 'pytest'],
+    private: true,
+    privateReason: 'Repositorio privado — proyecto personal en desarrollo activo.',
+  },
+  {
+    name: 'Encrypt-Vote',
+    description: 'Plataforma web de votación electrónica con cifrado híbrido X25519 + AES-256-GCM, separación padrón/urna y cadena de hash de auditoría. Arquitectura hexagonal, en etapa de scaffolding.',
+    technologies: ['Java', 'Spring Boot', 'React', 'TypeScript', 'PostgreSQL', 'Docker'],
+    private: true,
+    privateReason: 'Repositorio privado — proyecto personal en desarrollo activo.',
+  },
+  {
+    name: 'RC_AutoRobotSII',
+    description: 'Robot RPA transaccional sobre el portal del SII construido con UiPath ReFramework: colas, credenciales seguras y recuperación ante excepciones.',
+    technologies: ['UiPath', 'ReFramework'],
+    private: true,
+    privateReason: 'Repositorio privado por contener trazas de datos sensibles de entornos corporativos reales.',
+  },
+  {
+    name: 'RPA-ProdFinancieros',
+    description: 'Automatización RPA de procesos de productos financieros con UiPath ReFramework: colas transaccionales, logging y manejo de excepciones.',
+    technologies: ['UiPath', 'ReFramework'],
+    private: true,
+    privateReason: 'Repositorio privado por contener trazas de datos sensibles de entornos corporativos reales.',
+  },
+  {
+    name: 'REF_Carga_Cartas_SERNAC',
+    description: 'Robot RPA para la carga masiva de cartas regulatorias, construido sobre UiPath ReFramework con trazabilidad por transacción.',
+    technologies: ['UiPath', 'ReFramework'],
+    private: true,
+    privateReason: 'Repositorio privado por contener trazas de datos sensibles de entornos corporativos reales.',
+  },
+  {
+    name: 'REF_Respaldos_Casilla_Seguros',
+    description: 'Robot RPA de respaldo automático de casillas de correo del área de seguros, con UiPath ReFramework y manejo de excepciones.',
+    technologies: ['UiPath', 'ReFramework'],
+    private: true,
+    privateReason: 'Repositorio privado por contener trazas de datos sensibles de entornos corporativos reales.',
+  },
+  {
+    name: 'Ui-PRD-FINA',
+    description: 'Automatización UiPath (ReFramework) para procesos productivos del ámbito financiero.',
+    technologies: ['UiPath', 'ReFramework'],
+    private: true,
+    privateReason: 'Repositorio privado por contener trazas de datos sensibles de entornos corporativos reales.',
+  },
+  {
+    name: 'TranslatorBook',
+    description: 'Herramienta JavaScript para traducción de libros y documentos extensos, con localización basada en Fluent.',
+    technologies: ['JavaScript', 'Fluent', 'Python'],
+    private: true,
+    privateReason: 'Repositorio privado — proyecto personal en desarrollo activo.',
+  },
+  {
+    name: 'BaseGame_the_golden_crying',
+    description: 'Roguelite 2D en Godot 4 con enfoque documentation-first: 57 documentos de diseño, framework de validación spec-vs-código y checklist de publicación en Steam.',
+    technologies: ['Godot', 'GDScript', 'Python'],
+    private: true,
+    privateReason: 'Repositorio privado — proyecto personal en desarrollo activo.',
   },
 ]
 
@@ -417,9 +548,9 @@ export const VISION_ITEMS = [
 ]
 
 export const CONTACT = {
-  headline: 'Busco desafíos donde la automatización y los datos generen impacto real',
+  headline: 'Busco desafíos donde el análisis, los datos y la automatización generen impacto real',
   description:
-    'Si necesitas automatizar procesos, procesar datos a escala, integrar información o construir soluciones que mejoren la operación — conversemos. Disponible para oportunidades técnicas, freelance o colaboración profesional.',
+    'Si necesitas analizar datos y construir dashboards para el negocio, crear herramientas a medida, automatizar procesos o integrar información entre plataformas — conversemos. Disponible para oportunidades técnicas, freelance o colaboración profesional.',
   links: {
     email: 'jose.nicolas.candia@gmail.com',
     linkedin: 'https://www.linkedin.com/in/jose-candia-orostegui-a7861913a/',
