@@ -4,6 +4,7 @@ export const NAV_LINKS = [
   { label: 'Experiencia', href: '#experience' },
   { label: 'Stack', href: '#stack' },
   { label: 'Proyectos', href: '#projects' },
+  { label: 'Juegos', href: '#games' },
   { label: 'Impacto', href: '#impact' },
   { label: 'GitHub', href: '#github' },
   { label: 'Metodología', href: '#methodology' },
@@ -18,6 +19,7 @@ export const HERO = {
   subtitles: [
     'Transformo datos en dashboards e indicadores para decidir',
     'Construyo herramientas Python on-demand para la operación',
+    'Desarrollo componentes Salesforce con LWC',
     'Automatizo procesos con RPA, ETL y plataformas de datos',
     'Analizo el problema y construyo la solución que corresponde',
   ],
@@ -60,6 +62,7 @@ export const STACK = {
   'Machine Learning y estadística': ['scikit-learn', 'Ollama (LLMs locales)'],
   'Visualización y dashboards': ['Chart.js', 'matplotlib'],
   'Frontend y GUIs': ['React', 'Vite', 'Tailwind CSS', 'tkinter', 'customtkinter'],
+  'Salesforce': ['Lightning Web Components', 'Aura (migración a LWC)', 'Apex (fundamentos)', 'SOQL (fundamentos)'],
   'Automatización y ETL': ['UiPath', 'UiPath ReFramework', 'Pentaho PDI', 'Selenium', 'Robocorp', 'Playwright', 'Power Automate', 'BeautifulSoup'],
   'Testing y DevOps': ['pytest', 'Git', 'GitHub', 'GitHub Actions', 'GitHub Pages', 'Docker', 'PyInstaller'],
 }
@@ -184,6 +187,25 @@ export const PROJECTS = [
     technologies: ['Python', 'JavaScript', 'APIs', 'Google Sheets'],
     impact:
       'Reducción de tiempos en tareas rutinarias y estandarización de procesos que antes dependían de criterio individual.',
+  },
+]
+
+export const GAMES = [
+  {
+    title: 'Soul Lord',
+    genre: 'Juego de cartas · Duelo de héroes',
+    status: 'Prototipo',
+    description:
+      'Juego de cartas digital con edición propia, «Primera Hora». Diseño las reglas, las rarezas según el nivel de habilidad de cada carta y un sistema de colección por progresión, con sobres y carpetas coleccionables.',
+    tags: ['Diseño de juego', 'Balance de cartas', 'Progresión', 'Dirección de arte'],
+  },
+  {
+    title: 'LlantoÁureo',
+    genre: 'Roguelite 2D',
+    status: 'En desarrollo',
+    description:
+      'Exploración por pisos: el paso al siguiente permanece sellado hasta vencer al jefe. Construido en Godot 4 a partir de documentación de diseño, con un framework que valida el código contra las especificaciones. Próximo paso: llevarlo a la web.',
+    tags: ['Godot 4', 'GDScript', 'Python', 'Diseño de niveles'],
   },
 ]
 
@@ -386,7 +408,7 @@ export const EXPERIENCE_TIMELINE = [
     period: 'septiembre 2025 — Actualidad',
     location: 'Región Metropolitana, Chile',
     description:
-      'Desarrollo de automatizaciones, procesamiento de información y análisis de datos masivos para procesos de certificación contable y operación productiva.',
+      'Desarrollo de automatizaciones, procesamiento de información y análisis de datos masivos para procesos de certificación contable y operación productiva, con una etapa de desarrollo en Salesforce.',
     responsibilities: [
       'Desarrollo de soluciones con Python para automatización y validación de procesos',
       'Procesamiento, depuración y análisis de grandes volúmenes de datos',
@@ -394,7 +416,17 @@ export const EXPERIENCE_TIMELINE = [
       'Carga, migración y administración de datos en entornos productivos',
       'Apoyo en levantamiento funcional, historias de usuario y documentación de procesos',
     ],
-    technologies: ['Python', 'SQL', 'Procesamiento de Datos', 'Análisis de Datos', 'Automatización'],
+    focus: {
+      title: 'Desarrollo Salesforce',
+      duration: '3 meses',
+      items: [
+        'Desarrollo de Lightning Web Components para la vista de órdenes: tarjeta solicitada y seguimiento de despacho',
+        'Migración de componentes Aura a LWC a partir de historias de usuario',
+        'Extensión de utilidades compartidas para reconocer la marca de la tarjeta (Visa / Mastercard)',
+        'Coordinación con el equipo Apex para los cambios de backend que requieren los componentes',
+      ],
+    },
+    technologies: ['Python', 'SQL', 'Salesforce', 'LWC', 'JavaScript', 'Procesamiento de Datos', 'Análisis de Datos', 'Automatización'],
     current: true,
   },
   {

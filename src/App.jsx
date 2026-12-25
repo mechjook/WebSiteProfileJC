@@ -5,6 +5,7 @@ import About from './components/About'
 import Experience from './components/Experience'
 import Stack from './components/Stack'
 import Projects from './components/Projects'
+import Games from './components/Games'
 import Impact from './components/Impact'
 import GitHubEvidence from './components/GitHubEvidence'
 import Methodology from './components/Methodology'
@@ -25,6 +26,7 @@ export default function App() {
           <Experience />
           <Stack />
           <Projects />
+          <Games />
           <Impact />
           <GitHubEvidence />
           <Methodology />

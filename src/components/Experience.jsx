@@ -47,7 +47,7 @@ export default function Experience() {
               <div className="hidden lg:block lg:w-1/2" />
 
               {/* Card */}
-              <div className="ml-12 lg:ml-0 lg:w-1/2 card-base p-6 hover:border-accent-400/20 transition-all duration-300 group hover:shadow-[0_0_20px_rgba(74,222,128,0.08)]">
+              <div className="ml-10 sm:ml-12 lg:ml-0 lg:w-1/2 card-base p-5 sm:p-6 hover:border-accent-400/20 transition-all duration-300 group hover:shadow-[0_0_20px_rgba(74,222,128,0.08)]">
                 {/* Header */}
                 <div className="flex items-start justify-between gap-3 mb-3">
                   <div>
@@ -86,6 +86,24 @@ export default function Experience() {
                     </li>
                   ))}
                 </ul>
+
+                {/* Focus block */}
+                {job.focus && (
+                  <div className="mb-4 p-4 rounded-xl border border-accent-400/20 bg-accent-400/5">
+                    <div className="flex flex-wrap items-baseline justify-between gap-x-3 mb-2">
+                      <h4 className="text-sm font-semibold text-white">{job.focus.title}</h4>
+                      <span className="text-xs text-accent-400">{job.focus.duration}</span>
+                    </div>
+                    <ul className="space-y-1.5">
+                      {job.focus.items.map((item) => (
+                        <li key={item} className="text-gray-400 text-xs leading-relaxed flex gap-2">
+                          <span className="text-accent-400/60 mt-0.5 flex-shrink-0">&#x25B8;</span>
+                          {item}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
 
                 {/* Technologies */}
                 <div className="flex flex-wrap gap-1.5">

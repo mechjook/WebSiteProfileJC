@@ -15,7 +15,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-16 overflow-hidden"
+      className="relative min-h-screen flex items-center justify-center px-4 sm:px-6 lg:px-8 pt-24 pb-16 overflow-hidden"
     >
       {/* Aurora gradient background */}
       <div className="absolute inset-0 aurora-bg" />
@@ -93,7 +93,7 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.8 }}
-          className="h-10 flex items-center justify-center mb-10"
+          className="min-h-[5rem] sm:min-h-[2.5rem] flex items-center justify-center mb-10"
         >
           <div className="relative flex items-center gap-2">
             <span className="text-accent-400/60 font-mono text-sm select-none">

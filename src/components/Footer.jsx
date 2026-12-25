@@ -19,12 +19,12 @@ export default function Footer() {
             </span>
           </div>
 
-          <div className="flex items-center gap-5">
+          <div className="flex items-center gap-1">
             <a
               href={CONTACT.links.linkedin}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-500 hover:text-accent-400 hover:scale-110 transition-all duration-200"
+              className="p-2.5 text-gray-500 hover:text-accent-400 hover:scale-110 transition-all duration-200"
               aria-label="LinkedIn"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -35,7 +35,7 @@ export default function Footer() {
               href={CONTACT.links.github}
               target="_blank"
               rel="noopener noreferrer"
-              className="text-gray-500 hover:text-accent-400 hover:scale-110 transition-all duration-200"
+              className="p-2.5 text-gray-500 hover:text-accent-400 hover:scale-110 transition-all duration-200"
               aria-label="GitHub"
             >
               <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
@@ -44,7 +44,7 @@ export default function Footer() {
             </a>
             <a
               href={`mailto:${CONTACT.links.email}`}
-              className="text-gray-500 hover:text-accent-400 hover:scale-110 transition-all duration-200"
+              className="p-2.5 text-gray-500 hover:text-accent-400 hover:scale-110 transition-all duration-200"
               aria-label="Email"
             >
               <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>

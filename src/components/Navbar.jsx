@@ -86,13 +86,13 @@ export default function Navbar() {
             </a>
 
             {/* Desktop */}
-            <div className="hidden lg:flex items-center gap-1">
+            <div className="hidden xl:flex items-center gap-0.5">
               {NAV_LINKS.map((link) => (
                 <a
                   key={link.href}
                   href={link.href}
                   aria-current={activeSection === link.href ? 'true' : undefined}
-                  className={`px-3 py-2 text-sm rounded-lg transition-colors ${
+                  className={`px-2.5 py-2 text-sm whitespace-nowrap rounded-lg transition-colors ${
                     activeSection === link.href
                       ? 'text-accent-400 bg-accent-400/10'
                       : 'text-gray-400 hover:text-white hover:bg-white/5'
@@ -106,7 +106,7 @@ export default function Navbar() {
             {/* Mobile toggle */}
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
-              className="lg:hidden p-2 text-gray-400 hover:text-white transition-colors"
+              className="xl:hidden p-2.5 -mr-2.5 text-gray-400 hover:text-white transition-colors"
               aria-label={mobileOpen ? 'Cerrar menú' : 'Abrir menú'}
               aria-expanded={mobileOpen}
             >
@@ -135,16 +135,16 @@ export default function Navbar() {
               animate={{ opacity: 1, height: 'auto' }}
               exit={{ opacity: 0, height: 0 }}
               transition={{ duration: 0.3 }}
-              className="lg:hidden bg-navy-900/95 backdrop-blur-lg border-b border-navy-600/30 overflow-hidden"
+              className="xl:hidden bg-navy-900/95 backdrop-blur-lg border-b border-navy-600/30 overflow-hidden"
             >
-              <div className="px-4 py-4 space-y-1">
+              <div className="px-4 py-4 space-y-1 max-h-[calc(100vh-4rem)] max-h-[calc(100dvh-4rem)] overflow-y-auto overscroll-contain">
                 {NAV_LINKS.map((link) => (
                   <a
                     key={link.href}
                     href={link.href}
                     onClick={() => setMobileOpen(false)}
                     aria-current={activeSection === link.href ? 'true' : undefined}
-                    className={`block px-3 py-2 rounded-lg transition-colors ${
+                    className={`block px-3 py-2.5 rounded-lg transition-colors ${
                       activeSection === link.href
                         ? 'text-accent-400 bg-accent-400/10'
                         : 'text-gray-400 hover:text-white hover:bg-white/5'

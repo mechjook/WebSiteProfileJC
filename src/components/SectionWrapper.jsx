@@ -16,7 +16,7 @@ export default function SectionWrapper({ id, children, className = '' }) {
   const { ref, isInView } = useScrollAnimation()
 
   return (
-    <section id={id} ref={ref} className={`section-padding ${className}`}>
+    <section id={id} ref={ref} className={`section-padding overflow-x-clip scroll-mt-6 sm:scroll-mt-0 ${className}`}>
       <motion.div
         initial="hidden"
         animate={isInView ? 'visible' : 'hidden'}

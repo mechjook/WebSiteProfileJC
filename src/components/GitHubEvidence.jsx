@@ -23,9 +23,11 @@ function PrivateBadge({ reason }) {
   return (
     <div className="absolute top-3 right-3 z-10">
       <button
-        onClick={() => setShow(!show)}
+        onClick={() => setShow(true)}
         onMouseEnter={() => setShow(true)}
         onMouseLeave={() => setShow(false)}
+        onBlur={() => setShow(false)}
+        aria-expanded={show}
         className="px-2.5 py-0.5 text-[11px] font-semibold tracking-wide uppercase border border-amber-400/50 text-amber-400 bg-amber-400/10 rounded-md cursor-pointer select-none transition-all duration-200 hover:bg-amber-400/20 hover:border-amber-400/70"
       >
         Privado
@@ -68,8 +70,8 @@ export default function GitHubEvidence() {
               initial={{ opacity: 0, y: 30 }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: '-60px' }}
-              transition={{ duration: 0.5, delay: i * 0.1 }}
-              className="relative card-base p-6 hover:border-accent-400/20 transition-all duration-300 group flex flex-col overflow-hidden hover:shadow-[0_0_20px_rgba(74,222,128,0.08),0_0_40px_rgba(74,222,128,0.04)]"
+              transition={{ duration: 0.5, delay: (i % 2) * 0.1 }}
+              className="relative card-base p-5 sm:p-6 hover:border-accent-400/20 transition-all duration-300 group flex flex-col overflow-hidden hover:shadow-[0_0_20px_rgba(74,222,128,0.08),0_0_40px_rgba(74,222,128,0.04)]"
             >
               {/* Private badge */}
               {repo.private && <PrivateBadge reason={repo.privateReason} />}
@@ -77,16 +79,22 @@ export default function GitHubEvidence() {
               {/* Gradient top-border accent on hover */}
               <div className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-transparent via-accent-400 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
-              <div className="flex items-center gap-3 mb-3">
+              <div className={`flex items-center gap-3 mb-3 ${repo.private ? 'pr-20' : ''}`}>
                 <GitHubIcon className="w-5 h-5 text-accent-400 shrink-0" />
-                <a
-                  href={`https://github.com/mechjook/${repo.name}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-lg font-semibold text-white group-hover:text-accent-400 transition-colors font-mono truncate"
-                >
-                  {repo.name}
-                </a>
+                {repo.private ? (
+                  <span className="min-w-0 text-base sm:text-lg font-semibold text-white font-mono break-words">
+                    {repo.name}
+                  </span>
+                ) : (
+                  <a
+                    href={`https://github.com/mechjook/${repo.name}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="min-w-0 text-base sm:text-lg font-semibold text-white group-hover:text-accent-400 transition-colors font-mono break-words"
+                  >
+                    {repo.name}
+                  </a>
+                )}
               </div>
 
               <p className="text-gray-400 text-sm leading-relaxed mb-4 flex-1">
@@ -122,7 +130,7 @@ export default function GitHubEvidence() {
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: '-40px' }}
-          transition={{ duration: 0.5, delay: GITHUB_REPOS.length * 0.1 }}
+          transition={{ duration: 0.5, delay: 0 }}
           className="mt-10 flex justify-center"
         >
           <a
