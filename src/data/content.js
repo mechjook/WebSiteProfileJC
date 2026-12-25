@@ -15,11 +15,11 @@ export const NAV_LINKS = [
 
 export const HERO = {
   name: 'José Nicolás Candia',
-  title: 'Ingeniero Informático | Análisis de Datos, Dashboards, Automatización & Soluciones a Medida',
+  title: 'Ingeniero Informático | Desarrollo de Software, Análisis de Datos, Automatización e IA Aplicada',
   subtitles: [
     'Transformo datos en dashboards e indicadores para decidir',
     'Construyo herramientas Python on-demand para la operación',
-    'Desarrollo componentes Salesforce con LWC',
+    'Desarrollo con IA, con revisión y validación propias',
     'Automatizo procesos con RPA, ETL y plataformas de datos',
     'Analizo el problema y construyo la solución que corresponde',
   ],
@@ -41,14 +41,14 @@ export const ABOUT = {
         'Desarrollo herramientas a medida según la necesidad: motores de cálculo con GUI, CLIs parametrizables, portables .exe para usuarios finales y APIs REST — del requerimiento a la solución operando.',
     },
     {
-      title: 'Automatización RPA y ETL',
+      title: 'Automatización e integración de datos',
       description:
-        'Más de 4 años automatizando procesos críticos con UiPath, Robocorp, Selenium/Playwright y pipelines ETL en Python y Pentaho — eliminando tareas manuales y reduciendo errores.',
+        'Más de 4 años automatizando procesos críticos con UiPath, Selenium, Python y Pentaho, e integrando PostgreSQL, SQL Server, AWS Athena y APIs con foco en trazabilidad y consistencia entre fuentes.',
     },
     {
-      title: 'Plataformas de datos e integración',
+      title: 'Desarrollo asistido por IA',
       description:
-        'Integro y exploto información en PostgreSQL, SQL Server, AWS Athena, APIs y archivos planos/Excel, con foco en trazabilidad, calidad de datos y consistencia entre fuentes.',
+        'Trabajo con Claude, Codex y Gemini de forma coordinada, asignando a cada modelo las tareas en que rinde mejor. Defino las especificaciones, reviso el código y valido el resultado antes de integrarlo.',
     },
     {
       title: 'Desarrollo seguro y ciberseguridad',
@@ -65,9 +65,9 @@ export const ABOUT = {
 
 export const STACK = {
   'Lenguajes': ['Python', 'SQL', 'JavaScript', 'TypeScript', 'Java', 'GDScript', 'Regex'],
-  'Datos y análisis': ['SQL Server Management Studio', 'AWS Athena', 'PostgreSQL', 'PLpgSQL', 'pandas', 'openpyxl', 'SQLAlchemy', 'Excel Avanzado'],
+  'Datos y análisis': ['SQL Server Management Studio', 'AWS Athena', 'PostgreSQL', 'PLpgSQL', 'pandas', 'scikit-learn', 'openpyxl', 'SQLAlchemy', 'Excel Avanzado'],
   'APIs y backend': ['FastAPI', 'Pydantic', 'APIs REST', 'Spring Boot'],
-  'Machine Learning y estadística': ['scikit-learn', 'Ollama (LLMs locales)'],
+  'Desarrollo con IA': ['Claude', 'Claude Code', 'OpenAI Codex', 'Gemini', 'Ollama (LLMs locales)', 'Orquestación multiagente'],
   'Visualización y dashboards': ['Chart.js', 'matplotlib'],
   'Frontend y GUIs': ['React', 'Vite', 'Tailwind CSS', 'tkinter', 'customtkinter'],
   'Salesforce': ['Lightning Web Components', 'Aura (migración a LWC)', 'Apex (fundamentos)', 'SOQL (fundamentos)'],
@@ -187,6 +187,16 @@ export const PROJECTS = [
       '307 tests pasando y 95,4% de cobertura en el núcleo. Sistema funcional end-to-end validado contra Ollama real, con presupuestos globales de tokens, truncado defensivo e internacionalización.',
   },
   {
+    title: 'Flujo de desarrollo con múltiples IA',
+    problem:
+      'Los asistentes de IA aceleran la programación, pero sin especificaciones, control de cambios y revisión pueden introducir errores, inconsistencias y riesgos de seguridad.',
+    solution:
+      'Definí un método de trabajo para mis proyectos personales en el que Claude orquesta y valida, Codex genera recursos y Gemini resuelve tareas simples. Cada IA trabaja en su propia rama y los cambios avanzan por develop y QA; solo llegan a producción completos y con mi aprobación.',
+    technologies: ['Claude', 'Claude Code', 'OpenAI Codex', 'Gemini', 'Git', 'GitHub'],
+    impact:
+      'Desarrollo más rápido sin perder control: cada cambio queda documentado, revisado y trazable. La documentación, las decisiones y el control de calidad final siguen a mi cargo.',
+  },
+  {
     title: 'Herramientas internas de productividad',
     problem:
       'Equipos operativos dedicaban tiempo significativo a tareas repetitivas que podían estandarizarse y automatizarse con herramientas simples.',
@@ -201,19 +211,19 @@ export const PROJECTS = [
 export const GAMES = [
   {
     title: 'Soul Lord',
-    genre: 'Juego de cartas · Duelo de héroes',
+    genre: 'Juego de cartas digital',
     status: 'Prototipo',
     description:
-      'Juego de cartas digital con edición propia, «Primera Hora». Diseño las reglas, las rarezas según el nivel de habilidad de cada carta y un sistema de colección por progresión, con sobres y carpetas coleccionables.',
-    tags: ['Diseño de juego', 'Balance de cartas', 'Progresión', 'Dirección de arte'],
+      'Diseño y desarrollo de un producto propio, desde las reglas hasta la economía. Incluye un modelo de balance que asigna la rareza de cada carta según su nivel de habilidad, y un sistema de progresión y colección codificado por edición y categoría.',
+    tags: ['Diseño de sistemas', 'Modelado de reglas', 'Balance', 'Producto'],
   },
   {
     title: 'LlantoÁureo',
-    genre: 'Roguelite 2D',
+    genre: 'Videojuego 2D de exploración por niveles',
     status: 'En desarrollo',
     description:
-      'Exploración por pisos: el paso al siguiente permanece sellado hasta vencer al jefe. Construido en Godot 4 a partir de documentación de diseño, con un framework que valida el código contra las especificaciones. Próximo paso: llevarlo a la web.',
-    tags: ['Godot 4', 'GDScript', 'Python', 'Diseño de niveles'],
+      'Proyecto desarrollado en Godot 4 con enfoque documentation-first: el diseño se especifica antes de programar y un framework propio valida que el código cumpla esas especificaciones. La siguiente etapa contempla su migración a plataforma web.',
+    tags: ['Godot 4', 'GDScript', 'Python', 'Validación de especificaciones'],
   },
 ]
 
@@ -566,9 +576,9 @@ export const VISION_ITEMS = [
       'Profundizar en análisis, transformación y explotación de grandes volúmenes de datos con Python, SQL Server Management Studio y AWS Athena.',
   },
   {
-    title: 'Automatización inteligente',
+    title: 'Sistemas impulsados por IA',
     description:
-      'Llevar la automatización al siguiente nivel incorporando IA aplicada, clasificación de documentos y agentes técnicos.',
+      'Diseñar soluciones que integren modelos de lenguaje y agentes en procesos reales, con validación, trazabilidad y seguridad desde el diseño.',
   },
   {
     title: 'Integración y calidad de datos',
@@ -588,9 +598,9 @@ export const VISION_ITEMS = [
 ]
 
 export const CONTACT = {
-  headline: 'Busco desafíos donde el análisis, los datos y la automatización generen impacto real',
+  headline: 'Abierto a nuevos desafíos en desarrollo, datos e inteligencia artificial',
   description:
-    'Si necesitas analizar datos y construir dashboards para el negocio, crear herramientas a medida, automatizar procesos o integrar información entre plataformas — conversemos. Disponible para oportunidades técnicas, freelance o colaboración profesional.',
+    'Me interesan proyectos de desarrollo de software, análisis de datos, automatización, ciberseguridad y sistemas impulsados por IA. Estoy disponible para posiciones técnicas, proyectos freelance y colaboraciones profesionales.',
   links: {
     email: 'jose.nicolas.candia@gmail.com',
     linkedin: 'https://www.linkedin.com/in/jose-candia-orostegui-a7861913a/',

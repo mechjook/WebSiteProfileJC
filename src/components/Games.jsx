@@ -7,8 +7,8 @@ export default function Games() {
   return (
     <SectionWrapper id="games">
       <SectionTitle
-        title="Juegos Independientes"
-        subtitle="Proyectos personales que diseño y desarrollo fuera del trabajo"
+        title="Desarrollo de Videojuegos"
+        subtitle="Proyectos independientes de software: diseño de sistemas, arquitectura y producto"
       />
 
       <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
