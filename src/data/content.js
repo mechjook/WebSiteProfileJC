@@ -28,7 +28,7 @@ export const HERO = {
 
 export const ABOUT = {
   summary:
-    'Empecé en soporte TI, resolviendo incidentes y conociendo de cerca cómo trabajan los usuarios. De ahí pasé a automatizar procesos con RPA y ETL en el sector financiero, y luego al análisis de datos y la certificación contable en banca, donde también desarrollé componentes en Salesforce. Ese recorrido me permite entender primero la operación y después elegir la tecnología. Fuera del trabajo, diseño y desarrollo mis propios juegos.',
+    'Ingeniero en Informática con Magíster y más de 8 años de trayectoria en empresas de consumo masivo, retail financiero y banca, desde el soporte de plataformas críticas hasta el desarrollo de software, la automatización y el análisis de datos. Considero la seguridad parte del desarrollo y no una etapa final: en sistemas que manejan información financiera y personal, cada validación, permiso y dependencia es una línea de defensa frente a un ataque.',
   highlights: [
     {
       title: 'Análisis de negocio y dashboards',
@@ -49,6 +49,16 @@ export const ABOUT = {
       title: 'Plataformas de datos e integración',
       description:
         'Integro y exploto información en PostgreSQL, SQL Server, AWS Athena, APIs y archivos planos/Excel, con foco en trazabilidad, calidad de datos y consistencia entre fuentes.',
+    },
+    {
+      title: 'Desarrollo seguro y ciberseguridad',
+      description:
+        'Diplomado en Red Team (USACH) y experiencia en monitoreo de amenazas. Conocer cómo se ataca un sistema ayuda a construirlo mejor: validación de entradas, mínimo privilegio, protección de credenciales y control de dependencias vulnerables.',
+    },
+    {
+      title: 'Emprendimiento en ciberseguridad',
+      description:
+        'Desarrollo de forma independiente una plataforma de servicios para pymes chilenas: monitoreo de vulnerabilidades conocidas (CVE) en sus equipos y apoyo al cumplimiento de la normativa nacional de ciberseguridad y protección de datos. Actualmente en construcción.',
     },
   ],
 }
