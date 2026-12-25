@@ -123,18 +123,9 @@ export default function Hero() {
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1.0 }}
-          className="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-4 font-light italic"
+          className="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-12 font-light italic"
         >
           &ldquo;{HERO.tagline}&rdquo;
-        </motion.p>
-
-        <motion.p
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.8, delay: 1.1 }}
-          className="text-gray-400 max-w-2xl mx-auto mb-12"
-        >
-          {HERO.description}
         </motion.p>
 
         <motion.div

@@ -24,13 +24,11 @@ export const HERO = {
     'Analizo el problema y construyo la solución que corresponde',
   ],
   tagline: '+8 años creando soluciones en distintos ámbitos — del análisis y visualización de datos para el negocio a la automatización de procesos críticos.',
-  description:
-    'Analizo problemas de negocio y operación para construir la solución adecuada: dashboards e indicadores que apoyan decisiones, herramientas Python a medida, y automatizaciones RPA/ETL integradas con distintas plataformas de datos (PostgreSQL, SQL Server, AWS Athena).',
 }
 
 export const ABOUT = {
   summary:
-    'Ingeniero en Informática con más de 8 años de experiencia en entornos corporativos, enfocado en analizar problemas de negocio y operación para crear la solución adecuada en cada ámbito: análisis de datos y dashboards para apoyar decisiones, herramientas Python construidas a medida, y automatización de procesos con RPA y ETL sobre distintas plataformas de datos. He participado en proyectos para empresas del sector financiero, retail y consumo masivo, aportando en optimización de procesos, certificación contable, automatización operativa e integración de datos.',
+    'Empecé en soporte TI, resolviendo incidentes y conociendo de cerca cómo trabajan los usuarios. De ahí pasé a automatizar procesos con RPA y ETL en el sector financiero, y luego al análisis de datos y la certificación contable en banca, donde también desarrollé componentes en Salesforce. Ese recorrido me permite entender primero la operación y después elegir la tecnología. Fuera del trabajo, diseño y desarrollo mis propios juegos.',
   highlights: [
     {
       title: 'Análisis de negocio y dashboards',
